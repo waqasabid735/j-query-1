@@ -1,0 +1,17 @@
+body {
+  text-align: center;
+  padding-top: 100px;
+  transition: 0.3s;
+}
+
+/* Dark mode */
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+/* Fan image */
+#fan {
+  width: 200px;
+  margin-top: 20px;
+}
